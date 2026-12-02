@@ -20,11 +20,13 @@ flowchart LR
 
 This is an **experimental workflow**, not an automated application. The repository does not provide a renderer, a model, audio files, a transcription engine, or an end-to-end installer. An agent and separately configured tools are required. The example can be read without installing anything.
 
-## Explore the example and use the skill
+## Install and try it
 
-1. Read the [surge-pricing pilot case](examples/surge-pricing/README.md) and follow its link to the original article. The case summarizes the actual recorded process; the original episode and transcript are not included.
-2. For your own reading, give an agent access to the skill and approved source material. Specify the assigned pages, intended audience, desired output, and any limits on external services or spending. Check your agent's documentation for how to load a local skill; copying a file alone does not prove it was loaded.
-3. Use the templates to track claims and the outcome. Audio rendering and verification require separately selected tools. Keep source material and outputs where you are authorized to store them.
+Choose a project-only install (recommended) or a personal install across projects. The [setup guide](skills/reading-podcast/references/setup.md) includes copyable commands, suggested hardware, and a one-line speech test for an existing Qwen3-TTS model.
+
+**Using an agent for setup?** Ask it to “Read the setup guide, show me the install path, system requirements and command, and ask me before you run it.” After installation, start a new Codex session, attach the PDF, and ask it to use `$reading-podcast` to make the episode.
+
+See the [surge-pricing pilot](examples/surge-pricing/README.md) for a completed run.
 
 ## Production approach and boundaries
 
