@@ -16,7 +16,7 @@ This is an **experimental workflow**, not an automated application. The reposito
 
 Choose a project-only install (recommended) or a personal install across projects. The [setup guide](skills/reading-podcast/references/setup.md) includes copyable commands, suggested hardware, and a one-line speech test for an existing Qwen3-TTS model.
 
-**Using an agent for setup?** Ask it to “Read the setup guide, show me the install path, system requirements and command, and ask me before you run it.” After installation, start a new Codex session, attach the PDF, and ask it to use `$reading-podcast` to make the episode.
+**Using an agent for setup?** Ask it to “Read the setup guide, show me the install path, system requirements and command, and ask me before you run it.” After installation, start a new Codex session, attach a PDF approved for processing by your chosen agent, and ask it to use `$reading-podcast` to make the episode.
 
 See the [surge-pricing pilot](examples/surge-pricing/README.md) for a completed run.
 

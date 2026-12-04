@@ -28,7 +28,7 @@ test -r "$source_dir/SKILL.md" &&
   cp -R "$source_dir/." "$skills_dir/reading-podcast/"
 ```
 
-An “already exists” message leaves the installed copy intact. Start a fresh Codex session in the project, attach a PDF, and ask: **“Use $reading-podcast to turn the entire attached PDF into a two-host study podcast. Save the MP3 and cited transcript in this project.”**
+An “already exists” message leaves the installed copy intact. Start a fresh Codex session in the project, attach a PDF approved for processing by your chosen agent, and ask: **“Use $reading-podcast to turn the entire attached PDF into a two-host study podcast. Save the MP3 and cited transcript in this project.”**
 
 ## Suggested system setup
 
