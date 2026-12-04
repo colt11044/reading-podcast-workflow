@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="688" viewBox="0 0 880 688" role="img" aria-labelledby="title desc">
+  <title id="title">From reading to podcast</title>
+  <desc id="desc">Trace claims to the assigned pages and exhibits. Draft a two-host dialogue, check facts and polish delivery. The cited script becomes the transcript. Render the voices locally, compare the assembled audio with the script, and re-render flagged turns. Deliver the checked MP3 and cited transcript privately.</desc>
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif;fill:#193339}
+    .title {font-family:Georgia,serif;font-size:43px}
+    .label {font-size:15px;font-weight:bold;letter-spacing:1.4px}
+    .heading {font-size:25px;font-weight:bold}
+    .body {font-size:19px}
+    .small {font-size:17px}
+    .wire {fill:none;stroke:#47716d;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .arrow {fill:#47716d}
+  </style>
+  <rect width="880" height="688" rx="18" fill="#faf8f2"/>
+  <text x="36" y="62" class="title">From reading to podcast</text>
+  <text x="38" y="97" class="body">One reviewed script supplies both the dialogue and the citations.</text>
+
+  <rect x="36" y="129" width="356" height="143" rx="12" fill="#e2eeea"/>
+  <text x="56" y="158" class="label">SOURCE REVIEW</text>
+  <text x="56" y="195" class="heading">Read the assigned pages</text>
+  <text x="56" y="226" class="body">Inspect exhibits and link each</text>
+  <text x="56" y="250" class="body">claim to its source.</text>
+
+  <path d="M392 200h54" class="wire"/><path d="m451 200-10-6v12z" class="arrow"/>
+  <rect x="456" y="129" width="388" height="143" rx="12" fill="#e2eeea"/>
+  <text x="476" y="158" class="label">SCRIPT REVIEW</text>
+  <text x="476" y="195" class="heading">Write for two hosts</text>
+  <text x="476" y="226" class="body">Check facts against the reading.</text>
+  <text x="476" y="250" class="body">Then refine pacing and pronunciation.</text>
+
+  <path d="M650 272v29H216v29 M650 301v29" class="wire"/>
+  <path d="m216 336-6-10h12z M650 336l-6-10h12z" class="arrow"/>
+
+  <rect x="36" y="341" width="356" height="193" rx="12" fill="#fff" stroke="#baccc5"/>
+  <text x="56" y="373" class="label">TEXT</text>
+  <text x="56" y="414" class="heading">Keep the cited transcript</text>
+  <text x="56" y="450" class="body">Preserve the reviewed dialogue</text>
+  <text x="56" y="476" class="body">and page references so listeners</text>
+  <text x="56" y="502" class="body">can check what they hear.</text>
+
+  <rect x="456" y="341" width="388" height="193" rx="12" fill="#fff" stroke="#baccc5"/>
+  <text x="476" y="373" class="label">AUDIO</text>
+  <text x="476" y="414" class="heading">Render the voices locally</text>
+  <text x="476" y="450" class="body">Assemble the turns. Compare the</text>
+  <text x="476" y="476" class="body">decoded MP3 with the script and</text>
+  <text x="476" y="502" class="body">listen to flagged passages.</text>
+
+  <path d="M738 534v25H511v-17" fill="none" stroke="#98551d" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m511 536-6 10h12z" fill="#98551d"/>
+  <text x="624" y="583" text-anchor="middle" class="small" style="fill:#844514">Fix the affected turns and recheck</text>
+  <path d="M216 534v71 M786 534v71" class="wire"/>
+  <path d="m216 612-6-10h12z M786 612l-6-10h12z" class="arrow"/>
+  <rect x="36" y="617" width="808" height="53" rx="10" fill="#193e40"/>
+  <text x="440" y="651" text-anchor="middle" class="heading" style="fill:white">Private delivery · MP3 + cited transcript</text>
+</svg>

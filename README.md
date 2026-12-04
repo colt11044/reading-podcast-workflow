@@ -2,15 +2,7 @@
 
 A practical, source-grounded process for turning a reading into a two-host study conversation. It combines an agent skill, lightweight templates, and a real pilot case study.
 
-```mermaid
-flowchart LR
-  A[Choose reading and scope] --> B[Map sources and exhibits]
-  B --> C[Draft dialogue]
-  C --> D[Verify facts and polish delivery]
-  D --> E[Render audio locally]
-  E --> F[Check decoded audio and repair]
-  F --> G[Deliver audio and cited transcript]
-```
+![Workflow from assigned reading to private podcast: check claims and exhibits, verify the two-host script, preserve its citations, render and check the audio, repair flagged turns, and deliver the MP3 and transcript.](docs/workflow.svg)
 
 ## What is here
 
